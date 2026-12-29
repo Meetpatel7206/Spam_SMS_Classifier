@@ -104,3 +104,6 @@ Although the model achieved 95.16% accuracy, it missed 50 out of 131 spam messag
 - Tune model hyperparameters.
 - Explore word n-grams.
 - Improve spam recall while monitoring precision.
+
+## 👨‍💻 Author
+**Meet Patel**
